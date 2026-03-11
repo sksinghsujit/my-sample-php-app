@@ -9,7 +9,7 @@ session_start();
         <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
-        <h1>The UNREAL Employees App</h1>
+        <h1>The UNREAL Employees App - PHP</h1>
 
         <?php
         require_once("login_db.php");
